@@ -11,7 +11,8 @@ Please,
 
 - Respect people's time and effort.
 
-- Respect licensing of any code you bring into the project. Always reference it in the commit so it can be verified.
+- Respect licensing of any code you bring into the project.
+Always reference it in the commit so it can be verified, and mention it in the pull request.
 
 - Ann is boss, help her too!
 
